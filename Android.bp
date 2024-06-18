@@ -3,6 +3,10 @@
 // because the changes will be overridden on upgrade.
 // Content before the first "rust_*" or "genrule" module is preserved.
 
+package {
+    default_team: "trendy_team_android_rust",
+}
+
 rust_library {
     name: "libtermtree",
     host_supported: true,
